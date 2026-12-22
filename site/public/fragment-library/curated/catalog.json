@@ -1,0 +1,212 @@
+[
+  {
+    "sample_id": "EE87798",
+    "assembly": "hg38",
+    "label": "Bile duct cancer",
+    "group": "human_bile_duct_cancer",
+    "source": "FinaleDB",
+    "study": "10.1038/s41586-019-1272-6",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE86260",
+    "assembly": "hg38",
+    "label": "Bladder cancer",
+    "group": "human_bladder_cancer",
+    "source": "FinaleDB",
+    "study": "10.1016/j.cell.2015.11.050",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE87813",
+    "assembly": "hg38",
+    "label": "Breast cancer",
+    "group": "human_breast_cancer",
+    "source": "FinaleDB",
+    "study": "10.1038/s41586-019-1272-6",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE87876",
+    "assembly": "hg38",
+    "label": "Colorectal cancer",
+    "group": "human_colorectal_cancer",
+    "source": "FinaleDB",
+    "study": "10.1038/s41586-019-1272-6",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE87892",
+    "assembly": "hg38",
+    "label": "Duodenal cancer",
+    "group": "human_duodenal_cancer",
+    "source": "FinaleDB",
+    "study": "10.1038/s41586-019-1272-6",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE86253",
+    "assembly": "hg38",
+    "label": "Esophageal cancer",
+    "group": "human_esophageal_cancer",
+    "source": "FinaleDB",
+    "study": "10.1016/j.cell.2015.11.050",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE87893",
+    "assembly": "hg38",
+    "label": "Gastric cancer",
+    "group": "human_gastric_cancer",
+    "source": "FinaleDB",
+    "study": "10.1038/s41586-019-1272-6",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "SRR5875026",
+    "assembly": "hg38",
+    "label": "Glioblastoma",
+    "group": "human_glioblastoma",
+    "source": "ENA",
+    "study": "PRJNA320940",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE86252",
+    "assembly": "hg38",
+    "label": "Head and neck cancer",
+    "group": "human_head_and_neck_cancer",
+    "source": "FinaleDB",
+    "study": "10.1016/j.cell.2015.11.050",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE86241",
+    "assembly": "hg38",
+    "label": "Kidney cancer",
+    "group": "human_kidney_cancer",
+    "source": "FinaleDB",
+    "study": "10.1016/j.cell.2015.11.050",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE85769",
+    "assembly": "hg38",
+    "label": "Liver cancer",
+    "group": "human_liver_cancer",
+    "source": "FinaleDB",
+    "study": "10.1073/pnas.1500076112",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE88202",
+    "assembly": "hg38",
+    "label": "Lung cancer",
+    "group": "human_lung_cancer",
+    "source": "FinaleDB",
+    "study": "10.1038/s41586-019-1272-6",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE88268",
+    "assembly": "hg38",
+    "label": "Ovarian cancer",
+    "group": "human_ovarian_cancer",
+    "source": "FinaleDB",
+    "study": "10.1038/s41586-019-1272-6",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE88291",
+    "assembly": "hg38",
+    "label": "Pancreatic cancer",
+    "group": "human_pancreatic_cancer",
+    "source": "FinaleDB",
+    "study": "10.1038/s41586-019-1272-6",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE86262",
+    "assembly": "hg38",
+    "label": "Prostate cancer",
+    "group": "human_prostate_cancer",
+    "source": "FinaleDB",
+    "study": "10.1016/j.cell.2015.11.050",
+    "roi_hits": 3,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE86227",
+    "assembly": "hg38",
+    "label": "Skin cancer",
+    "group": "human_skin_cancer",
+    "source": "FinaleDB",
+    "study": "10.1016/j.cell.2015.11.050",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE86242",
+    "assembly": "hg38",
+    "label": "Testicular cancer",
+    "group": "human_testicular_cancer",
+    "source": "FinaleDB",
+    "study": "10.1016/j.cell.2015.11.050",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "EE86231",
+    "assembly": "hg38",
+    "label": "Uterine cancer",
+    "group": "human_uterine_cancer",
+    "source": "FinaleDB",
+    "study": "10.1016/j.cell.2015.11.050",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "SRR30972008",
+    "assembly": "mm10",
+    "label": "Melanoma · A2058 xenograft mouse host",
+    "group": "mouse_host_a2058",
+    "source": "ENA",
+    "study": "PRJNA1172290",
+    "roi_hits": 2,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "SRR30972011",
+    "assembly": "mm10",
+    "label": "Lung cancer · A427 xenograft mouse host",
+    "group": "mouse_host_a427",
+    "source": "ENA",
+    "study": "PRJNA1172290",
+    "roi_hits": 1,
+    "fragment_count": 2000
+  },
+  {
+    "sample_id": "SRR30972015",
+    "assembly": "mm10",
+    "label": "Breast cancer · HCC1937 xenograft mouse host",
+    "group": "mouse_host_hcc1937",
+    "source": "ENA",
+    "study": "PRJNA1172290",
+    "roi_hits": 0,
+    "fragment_count": 2000
+  }
+]

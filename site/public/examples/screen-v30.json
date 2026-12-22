@@ -1,0 +1,111 @@
+{
+  "dataset_id": "cfreisd-mini-trial-v1",
+  "ranking_file": "screen-v30.tsv",
+  "input_manifest": "mini_manifest.json",
+  "result_source": "Recomputed using the archived cfREISD V5 operator and the bundled protocol. The cloud installer checks all candidate scores and product counts against a fresh job.",
+  "synthetic_inputs": true,
+  "scientific_validation": false,
+  "input_fragments": 1000,
+  "sample_count": 2,
+  "protocol": {
+    "library_name": "cfREISD_default",
+    "enzyme_selection": {
+      "mode": "single",
+      "max_enzymes": 1
+    },
+    "fragment_selection": {
+      "end_requirement": {
+        "mode": "both_end"
+      },
+      "length_filter": {
+        "enabled": true,
+        "min_length": 100,
+        "max_length": 250
+      }
+    },
+    "read_length": 150,
+    "output": {
+      "save_subfragments": true,
+      "calculate_fragment_utilization": true
+    },
+    "pipeline": {
+      "run_single": true,
+      "run_double": true,
+      "max_fragments": null,
+      "sampling_mode": "reservoir",
+      "random_seed": 20260901,
+      "max_double_enzymes": null,
+      "max_double_pairs": null
+    },
+    "scores": {
+      "roi_bin_size": 100,
+      "proximity_tau": 50,
+      "cut_density_reference": 1e-06,
+      "weights": {
+        "BS": {
+          "cpg_density_enrichment": 0.6,
+          "cut_density": 0.25,
+          "size_pass_rate": 0.15
+        },
+        "CES": {
+          "target_cpg_coverage": 0.7,
+          "target_cpg_proximity": 0.3
+        },
+        "RES": {
+          "roi_base_coverage": 0.6,
+          "roi_cpg_coverage": 0.25,
+          "roi_uniformity": 0.15
+        },
+        "group": {
+          "base_score": 0.7,
+          "efficiency_score": 0.3
+        },
+        "final": {
+          "global_cpg": 0.3,
+          "target_cpg": 0.4,
+          "roi": 0.3
+        }
+      }
+    }
+  },
+  "sha256": {
+    "enzyme_input.tsv": "157401e7e317c5430e139ae29b74b499e88f8b54d558e81a4f02cb2f83120228",
+    "targets.tsv": "25025f54e60e86c9261bd3395a7d0c3605c560aa3a0369bbf04ca69ca7c10354",
+    "mini_sample_A.tsv": "9dfa2bb5f3112fe71fbe0c3048fe952531b09f50d5d602719f76696cb2ffa594",
+    "mini_sample_B.tsv": "aedccd8252f6ff26ef551e8ededc141de64b7ce48df937530fb7e332a18bfa4e",
+    "synthetic.fa": "c18f1c5eb478c02c98040b70c723881858cbc02160f22644b0364a9303667b22",
+    "screen-v30.tsv": "132b0edf9ab0b697f1e10ec7ed6fcb89ceb27d6b721d8d5aa9ecc046b7134f16",
+    "screen-v30-results.zip": "0722f6a4adfd394bc9e1e67d8ae6beb83b29cb711e4720d017f7544428985092"
+  },
+  "operator_sha256": {
+    "app/check_gateway.py": "7197d59852b507786419bac9cc22ddb4180c4f17ce93056c75ff946325bd9e45",
+    "app/cohort_registry.py": "43c602ff196a0fbe55814b691bbd2c15bb934b3d84d9ddfe73741efd2faab8e4",
+    "app/config_weights.py": "dc0f4911c054b544db5bff47a4294d551b5e0cf9f2d4863a0013d56bf4c00285",
+    "app/fragment_io.py": "77ebe9e55665f531e7ea2cf3b6ef74787a5e86ab2339ae532213aac008fec8e1",
+    "app/plot_results.py": "64f0368627d3d17fd143930765f6ef244b0e234446d48dbe8a519683083ba5eb",
+    "app/prepare_public_trial.py": "44ec1bb33060e5abb44feeca9d3e81f89d6f73e5be27328835f223d6af1220e3",
+    "app/public_gateway.py": "0e7670f3311b32dda16cbbd3b8704e3247129b42af36402c4368e5081adcb68d",
+    "app/run_mini_trial.py": "07ca66c270fd64a7341b470403a700be4f93a3dcded3191fdbdcfceb7870d64f",
+    "app/run_pipeline.py": "df26d689e053edc615778a2afb25a2f0b550350d4bd85e119d392bc4bb477bb7",
+    "engine/modules/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "engine/modules/bs_score.py": "9861da980d09d77c9f98450ca1e8a3ea62ec6319533296cac4ead9e53d41d1b1",
+    "engine/modules/cfdna_stream.py": "dfc4c23bf40ccea9076c4038734629b9190c69b74a89d20d8419e6592f0a3143",
+    "engine/modules/contig_policy.py": "5053257d605ad8aed9293e313a824e360d54155147b7f0c9a72c50f34c06a254",
+    "engine/modules/cpg_counter.py": "2c411ac37bf9abf9ddd8a1d951973cf834d217b22668d4be1c29c70ee499f6ac",
+    "engine/modules/digestion_simulator.py": "8196890888d5bae6bb8b1b7b0dcd764c7ea82b9307a7217dae3a14add2183435",
+    "engine/modules/double_enzyme_engine.py": "ac8eb32b57804195773ae2b7dd2f3b092c59ddd41d0e7e325002548c254d4473",
+    "engine/modules/enzyme_engine.py": "909be0189970ee64904d8984b501f0f096ba791f6edece26191adf6d39f945b2",
+    "engine/modules/fragment_filter.py": "0d45fbeea40027837b3b687d9f1e58b263cdc1409d9b952cd29578d006defc76",
+    "engine/modules/input_check.py": "f3c2529b20705b71e2aae1d9a124175ba84a40e16b7de86bdf279e3b89775438",
+    "engine/modules/ranking.py": "275a5e56294dcd42330ae2d3b84ee43e8a3f5506c682ce6fed5da92a82a0b79a",
+    "engine/modules/result_writer.py": "320d55ccb011a8319924a46e9e4776f8bc48b2711baaa50e53ed29fd0d24c5c4",
+    "engine/modules/scoring_v5.py": "d732cd99bcc423ed81b78949c396f92cbd6a0eb4fb8207b89863bdb9eabd1b87",
+    "engine/modules/signature_outputs.py": "e689b2f04bee3c221af4c6c9f396d93dc6cab5e50852d984e3ec8f4d1a98c0fa",
+    "engine/modules/target_index.py": "9837c53768e27604d288ce2fc73a60602093246c699b520c04c6a00080892b65",
+    "engine/modules/target_overlap.py": "9a9eb8d01659b86f204f14f731a3de601b646c4febd83e5a8dbad932e9461bd4",
+    "engine/modules/tes_cpg.py": "971fafea1db4e5a3e9a34f9ab589b8c11430d2c083d3da8bbd78b052d4b4f70e",
+    "engine/modules/tes_roi.py": "57472321442a023e30e11b5f490fddcf89387b1d0b747cc27250e58fb3fb110a",
+    "engine/modules/utilization.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "note": "Only synthetic data are included. The demonstration bundle omits the local job ID. Use Import results ZIP or ranking TSV to inspect it in the workbench."
+}

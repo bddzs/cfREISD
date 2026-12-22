@@ -1,0 +1,38 @@
+{
+  "dataset_id": "cfreisd-mini-trial-v1",
+  "synthetic": true,
+  "contains_human_data": false,
+  "reference": "synthetic.fa",
+  "reference_contigs": 24,
+  "reference_bp": 115200,
+  "samples": [
+    {
+      "file": "mini_sample_A.tsv",
+      "fragments": 500
+    },
+    {
+      "file": "mini_sample_B.tsv",
+      "fragments": 500
+    }
+  ],
+  "enabled_enzymes": 2,
+  "single_candidates": 2,
+  "pair_candidates": 1,
+  "target_CpGs": 120,
+  "target_ROIs": 9,
+  "top_strand_geometry": {
+    "single_cut_spacing_bp": 240,
+    "union_adjacent_cut_spacing_bp": [
+      118,
+      122
+    ]
+  },
+  "note": "Top-strand reference geometry only, not V5 scores, predicted scientific performance or a validated biological benchmark.",
+  "sha256": {
+    "mini_sample_A.tsv": "9dfa2bb5f3112fe71fbe0c3048fe952531b09f50d5d602719f76696cb2ffa594",
+    "mini_sample_B.tsv": "aedccd8252f6ff26ef551e8ededc141de64b7ce48df937530fb7e332a18bfa4e",
+    "enzyme_input.tsv": "157401e7e317c5430e139ae29b74b499e88f8b54d558e81a4f02cb2f83120228",
+    "targets.tsv": "25025f54e60e86c9261bd3395a7d0c3605c560aa3a0369bbf04ca69ca7c10354",
+    "reference_geometry.tsv": "a35b5212ae524df090e92e44b69be2570e12376ba1b8c3852d35cd5b076da721"
+  }
+}

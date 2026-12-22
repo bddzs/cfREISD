@@ -1,0 +1,4 @@
+mode	enzyme	CpG_hits	CpG_total	ROI_hits	ROI_total
+SINGLE	HhaI	100	120	3	3
+SINGLE	MspI	102	120	3	3
+DOUBLE	MspI+HhaI	106	120	3	3

@@ -1,0 +1,8 @@
+ARG BASE=cfreisd-local:archive
+FROM ${BASE} AS ingest
+USER root
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl bwa samtools tabix && rm -rf /var/lib/apt/lists/*
+COPY ingest /opt/full21/ingest/
+COPY prepare.py /opt/full21/
+USER cfreisd
+CMD ["python","-u","/opt/full21/prepare.py"]

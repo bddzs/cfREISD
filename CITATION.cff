@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the archived release used for your analysis. The MIT notices cover the V5 source and web application with its wrapper. See LICENSE.md for scope and exceptions."
+title: "cfREISD ranks restriction enzymes for cell-free DNA"
+type: software
+license: MIT
+version: "33.6"
+url: "https://cfreisd.xyz/bdd"
+authors:
+  - family-names: "Bao"
+    given-names: "Daode"
+    affiliation: "Institute of Health and Medicine, Hefei Comprehensive National Science Center, Hefei, China"
+  - family-names: "Yan"
+    given-names: "Miaomiao"
+    affiliation: "Institute of Health and Medicine, Hefei Comprehensive National Science Center, Hefei, China"
+  - family-names: "Sun"
+    given-names: "Xueguang"
+    affiliation: "Institute of Health and Medicine, Hefei Comprehensive National Science Center, Hefei, China"
+keywords:
+  - cell-free DNA
+  - restriction enzymes
+  - CpG coverage
+  - reduced representation bisulfite sequencing
+
+repository-code: "https://github.com/BDDZS/cfREISD"

@@ -1,0 +1,62 @@
+# cfREISD V5 unified one-click protocol template
+# The website loads these defaults automatically; edit parameters in the interface.
+library_name: cfREISD_default
+
+# The wrapper runs all enabled enzymes as single-enzyme candidates and
+# all enabled-enzyme pairs as double-enzyme candidates.
+enzyme_selection:
+  # Legacy V5 compatibility fields; the wrapper runs both modes and all enabled enzymes.
+  # To limit double-combination work, use pipeline.max_double_enzymes / max_double_pairs below.
+  mode: single
+  max_enzymes: 1
+
+fragment_selection:
+  end_requirement:
+    mode: both_end
+  length_filter:
+    enabled: true
+    min_length: 100
+    max_length: 250
+
+# V5 target proximity calculation uses read_length and scores.proximity_tau.
+read_length: 150
+
+output:
+  save_subfragments: true
+  calculate_fragment_utilization: true
+
+pipeline:
+  run_single: true
+  run_double: true
+  max_fragments: null       # null = all fragments; use a positive integer for a test run
+  sampling_mode: reservoir  # reservoir or head; fixed seed gives reproducible sampling
+  random_seed: 20260901
+  max_double_enzymes: null  # null = use every enabled enzyme
+  max_double_pairs: null    # null = use every possible pair
+
+scores:
+  roi_bin_size: 100
+  proximity_tau: 50
+  cut_density_reference: 0.000001
+
+  # All weights below reproduce the current V5 default formula.
+  # Each weight group must sum to exactly 1.0.
+  weights:
+    BS:
+      cpg_density_enrichment: 0.60
+      cut_density: 0.25
+      size_pass_rate: 0.15
+    CES:
+      target_cpg_coverage: 0.70
+      target_cpg_proximity: 0.30
+    RES:
+      roi_base_coverage: 0.60
+      roi_cpg_coverage: 0.25
+      roi_uniformity: 0.15
+    group:
+      base_score: 0.70
+      efficiency_score: 0.30
+    final:
+      global_cpg: 0.30
+      target_cpg: 0.40
+      roi: 0.30

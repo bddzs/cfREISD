@@ -1,0 +1,11 @@
+name: cfreisd-rrbs
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - bismark=0.24.2
+  - bowtie2=2.5.4
+  - samtools=1.21
+  - trim-galore=0.6.10
+  - cutadapt=4.9

@@ -1,0 +1,212 @@
+[
+  {
+    "sample_id": "EE87798",
+    "assembly": "hg38",
+    "category_zh": "胆管癌",
+    "group": "human_bile_duct_cancer",
+    "study": "10.1038/s41586-019-1272-6",
+    "provider_sample": "CGPLPA131",
+    "label": "Bile duct cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "EE86260",
+    "assembly": "hg38",
+    "category_zh": "膀胱癌",
+    "group": "human_bladder_cancer",
+    "study": "10.1016/j.cell.2015.11.050",
+    "provider_sample": "IC38",
+    "label": "Bladder cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "EE87813",
+    "assembly": "hg38",
+    "category_zh": "乳腺癌",
+    "group": "human_breast_cancer",
+    "study": "10.1038/s41586-019-1272-6",
+    "provider_sample": "CGPLBR102",
+    "label": "Breast cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "EE87876",
+    "assembly": "hg38",
+    "category_zh": "结直肠癌",
+    "group": "human_colorectal_cancer",
+    "study": "10.1038/s41586-019-1272-6",
+    "provider_sample": "CGCRC306",
+    "label": "Colorectal cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "EE87892",
+    "assembly": "hg38",
+    "category_zh": "十二指肠癌",
+    "group": "human_duodenal_cancer",
+    "study": "10.1038/s41586-019-1272-6",
+    "provider_sample": "CGPLPA113",
+    "label": "Duodenal cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "EE86253",
+    "assembly": "hg38",
+    "category_zh": "食管癌",
+    "group": "human_esophageal_cancer",
+    "study": "10.1016/j.cell.2015.11.050",
+    "provider_sample": "IC30",
+    "label": "Esophageal cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "EE87893",
+    "assembly": "hg38",
+    "category_zh": "胃癌",
+    "group": "human_gastric_cancer",
+    "study": "10.1038/s41586-019-1272-6",
+    "provider_sample": "CGST102",
+    "label": "Gastric cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "SRR5875026",
+    "assembly": "hg38",
+    "category_zh": "胶质母细胞瘤",
+    "group": "human_glioblastoma",
+    "study": "PRJNA320940",
+    "provider_sample": "SRX3042071",
+    "label": "Glioblastoma",
+    "source": "ENA"
+  },
+  {
+    "sample_id": "EE86252",
+    "assembly": "hg38",
+    "category_zh": "头颈癌",
+    "group": "human_head_and_neck_cancer",
+    "study": "10.1016/j.cell.2015.11.050",
+    "provider_sample": "IC29",
+    "label": "Head and neck cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "EE86241",
+    "assembly": "hg38",
+    "category_zh": "肾癌",
+    "group": "human_kidney_cancer",
+    "study": "10.1016/j.cell.2015.11.050",
+    "provider_sample": "IC18",
+    "label": "Kidney cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "EE85769",
+    "assembly": "hg38",
+    "category_zh": "肝癌",
+    "group": "human_liver_cancer",
+    "study": "10.1073/pnas.1500076112",
+    "provider_sample": "HOT426",
+    "label": "Liver cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "EE88202",
+    "assembly": "hg38",
+    "category_zh": "肺癌",
+    "group": "human_lung_cancer",
+    "study": "10.1038/s41586-019-1272-6",
+    "provider_sample": "CGPLLU176",
+    "label": "Lung cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "EE88268",
+    "assembly": "hg38",
+    "category_zh": "卵巢癌",
+    "group": "human_ovarian_cancer",
+    "study": "10.1038/s41586-019-1272-6",
+    "provider_sample": "CGPLOV20",
+    "label": "Ovarian cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "EE88291",
+    "assembly": "hg38",
+    "category_zh": "胰腺癌",
+    "group": "human_pancreatic_cancer",
+    "study": "10.1038/s41586-019-1272-6",
+    "provider_sample": "CGPLPA14",
+    "label": "Pancreatic cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "EE86262",
+    "assembly": "hg38",
+    "category_zh": "前列腺癌",
+    "group": "human_prostate_cancer",
+    "study": "10.1016/j.cell.2015.11.050",
+    "provider_sample": "IC40",
+    "label": "Prostate cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "EE86227",
+    "assembly": "hg38",
+    "category_zh": "皮肤癌",
+    "group": "human_skin_cancer",
+    "study": "10.1016/j.cell.2015.11.050",
+    "provider_sample": "IC03",
+    "label": "Skin cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "EE86242",
+    "assembly": "hg38",
+    "category_zh": "睾丸癌",
+    "group": "human_testicular_cancer",
+    "study": "10.1016/j.cell.2015.11.050",
+    "provider_sample": "IC19",
+    "label": "Testicular cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "EE86231",
+    "assembly": "hg38",
+    "category_zh": "子宫癌",
+    "group": "human_uterine_cancer",
+    "study": "10.1016/j.cell.2015.11.050",
+    "provider_sample": "IC08",
+    "label": "Uterine cancer",
+    "source": "FinaleDB"
+  },
+  {
+    "sample_id": "SRR30972008",
+    "assembly": "mm10",
+    "category_zh": "人黑色素瘤 A2058 移植模型小鼠宿主",
+    "group": "mouse_host_a2058",
+    "study": "PRJNA1172290",
+    "provider_sample": "SRX26367083",
+    "label": "Melanoma · A2058 xenograft mouse host",
+    "source": "ENA"
+  },
+  {
+    "sample_id": "SRR30972011",
+    "assembly": "mm10",
+    "category_zh": "人肺癌 A427 移植模型小鼠宿主",
+    "group": "mouse_host_a427",
+    "study": "PRJNA1172290",
+    "provider_sample": "SRX26367080",
+    "label": "Lung cancer · A427 xenograft mouse host",
+    "source": "ENA"
+  },
+  {
+    "sample_id": "SRR30972015",
+    "assembly": "mm10",
+    "category_zh": "人乳腺癌 HCC1937 移植模型小鼠宿主",
+    "group": "mouse_host_hcc1937",
+    "study": "PRJNA1172290",
+    "provider_sample": "SRX26367076",
+    "label": "Breast cancer · HCC1937 xenograft mouse host",
+    "source": "ENA"
+  }
+]

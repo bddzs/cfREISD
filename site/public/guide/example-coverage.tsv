@@ -1,0 +1,7 @@
+sample	assembly	min_depth	min_dyads_per_region	feature	covered	denominator	fraction	matched_rows	noncanonical_rows	off_reference_rows
+cfREISD_mini_hg38.cov.gz	hg38	5	3	dyads	29	29401360	9.86348930797759e-7	37	0	0
+cfREISD_mini_hg38.cov.gz	hg38	5	3	islands	2	27949	0.0000715589108733765	37	0	0
+cfREISD_mini_hg38.cov.gz	hg38	5	3	promoters	1	20084	0.00004979087831109341	37	0	0
+cfREISD_mini_mm10.cov.gz	mm10	5	3	dyads	6	21867550	2.743791599882017e-7	8	0	0
+cfREISD_mini_mm10.cov.gz	mm10	5	3	islands	1	16009	0.00006246486351427322	8	0	0
+cfREISD_mini_mm10.cov.gz	mm10	5	3	promoters	1	21846	0.00004577497024626934	8	0	0

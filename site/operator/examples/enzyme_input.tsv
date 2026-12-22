@@ -1,0 +1,3 @@
+enzyme_name	recognition_sequence	enabled
+MspI	C^CGG	TRUE
+HhaI	GCG^C	TRUE

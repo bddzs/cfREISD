@@ -1,0 +1,17 @@
+*
+!public
+!public/**
+!web
+!web/**
+!operator
+!operator/**
+!map
+!map/**
+!tools
+!tools/**
+!cloud
+!cloud/**
+!checks
+!checks/**
+**/__pycache__
+**/.pipeline.lock

@@ -1,0 +1,14 @@
+*{box-sizing:border-box}body{margin:0;background:#f5f8f6;color:#142e27;font:16px/1.55 Inter,Arial,sans-serif}header{background:white;border-bottom:1px solid #d4e2da;padding:14px max(5%,calc((100vw - 1010px)/2));display:flex;align-items:center;gap:28px;flex-wrap:wrap}header strong{font-size:22px}a{color:#13634d;text-underline-offset:3px}main{max-width:1050px;margin:36px auto;padding:0 20px 60px}h1{font-size:clamp(29px,4vw,43px);margin:0 0 .2em;line-height:1.15;letter-spacing:-.035em}h2{font-size:21px;margin:0 0 12px}p{margin:.4em 0 .85em}section{background:white;border:1px solid #d8e4dc;border-radius:12px;padding:24px;margin:20px 0}.row{display:flex;gap:16px;align-items:end;flex-wrap:wrap}label{display:grid;gap:6px;font-weight:600}select,input,button{font:inherit;border:1px solid #b4c9bd;border-radius:6px;padding:8px 12px;background:white;max-width:100%}input[type=number]{width:104px}input[type=file]{max-width:calc(100vw - 95px)}button{cursor:pointer;background:#176951;color:white;border-color:#176951}button:disabled{opacity:.55;cursor:wait}.quiet{color:#4b6259}.scroller{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;border-bottom:1px solid #e0e9e3;padding:8px 12px}th{background:#eff5f0}output{display:block;margin:12px 0;color:#174b39}footer{color:#51685d;font-size:14px}.links{display:flex;gap:20px;flex-wrap:wrap}details{margin-top:12px}summary{cursor:pointer;color:#18684e}button.secondary{background:white;color:#16654e}
+
+.sample-choice{display:flex;gap:.65rem;flex-wrap:wrap;border:0;margin:.5rem 0 1rem;padding:0}
+.sample-choice legend{font-weight:600;margin-bottom:.35rem}
+.sample-choice label{display:flex;align-items:center;gap:.5rem;padding:.4rem .8rem;border:1px solid #a8c1b6;border-radius:6px;cursor:pointer}
+.sample-choice label:has(:checked){background:#e5f3ea;border-color:#18694e}
+.sample-choice input{accent-color:#176951}
+[hidden]{display:none!important}
+
+#status.input-error{border-left:3px solid #a33d26;padding-left:.65rem;color:#842e21}
+
+#coverage-chart { margin: 1rem 0; }
+#coverage-chart svg { display: block; width: 100%; min-width: 720px; height: auto; }
+.coverage-downloads, .coverage-downloads .links { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem; }

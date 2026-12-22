@@ -1,0 +1,63 @@
+{
+  "accession": "GSM8645134",
+  "sourceSHA256": "f460b173c5114db90b36304779b38bb50b859ca8d5f23e59acd7686c9aa46ffe",
+  "results": [
+    {
+      "assembly": "hg38",
+      "depth": 5,
+      "minSites": 3,
+      "rows": 5230168,
+      "matched": 5207951,
+      "offRef": 9063,
+      "noncanonical": 13154,
+      "hit": {
+        "dyads": 2075459,
+        "islands": 23061,
+        "promoters": 13911
+      },
+      "den": {
+        "dyads": 29401360,
+        "islands": 27949,
+        "promoters": 20084
+      }
+    },
+    {
+      "assembly": "hg38",
+      "depth": 1,
+      "minSites": 1,
+      "rows": 5230168,
+      "matched": 5207951,
+      "offRef": 9063,
+      "noncanonical": 13154,
+      "hit": {
+        "dyads": 3780725,
+        "islands": 25048,
+        "promoters": 16189
+      },
+      "den": {
+        "dyads": 29401360,
+        "islands": 27949,
+        "promoters": 20084
+      }
+    },
+    {
+      "assembly": "hg38",
+      "depth": 10,
+      "minSites": 5,
+      "rows": 5230168,
+      "matched": 5207951,
+      "offRef": 9063,
+      "noncanonical": 13154,
+      "hit": {
+        "dyads": 1544416,
+        "islands": 21041,
+        "promoters": 12355
+      },
+      "den": {
+        "dyads": 29401360,
+        "islands": 27949,
+        "promoters": 20084
+      }
+    }
+  ]
+}

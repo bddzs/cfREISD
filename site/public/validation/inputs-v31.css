@@ -1,0 +1,21 @@
+.switch{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;background:#edf4f0;border-radius:9px}
+.switch button{border:none;background:transparent;color:#125740;font-weight:600}
+.switch button[aria-pressed=true]{color:white;background:#176951}
+#input h3{font-size:18px;margin:4px 0 6px}
+.params{display:flex;gap:16px;align-items:end;flex-wrap:wrap;margin:20px 0}
+.params label{min-width:0}.params select,.params input{height:44px}.params input{width:130px}
+.pick{display:grid;grid-template-columns:minmax(0,1fr) 218px;gap:24px;align-items:center;padding:20px;background:#f1f8f4;border-radius:10px;border:1px solid #d5e9dd}
+.tag{color:#176951;font-weight:bold;letter-spacing:.08em;font-size:12px}
+.buttons{display:grid;gap:8px;align-content:start}
+.minis{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.minis>div{display:flex;flex-direction:column;border:1px solid #dbe6e0;border-radius:10px;padding:16px}
+.minis .buttons{margin-top:auto;justify-items:start}
+.feedback{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+small,.quiet{color:#476458;font-size:14px}
+#input output,td{overflow-wrap:anywhere}#input button:disabled{cursor:not-allowed}
+#format pre{overflow:auto;padding:15px;border-radius:8px;background:#f4f7f5;font-size:14px}
+#format th,#format td{white-space:nowrap}#local .row{margin:16px 0}#local input{min-width:0;max-width:100%}
+#format a,#input a{overflow-wrap:anywhere}
+#results{scroll-margin-top:14px}
+button:focus-visible,a:focus-visible{outline:3px solid #ce7606;outline-offset:3px}
+@media(max-width:710px){.pick,.minis{grid-template-columns:minmax(0,1fr);gap:12px}section{padding:16px}header{gap:8px 17px}main{padding:0 12px 40px;margin:22px auto}.switch{display:flex}.switch button{flex:1;padding:9px 6px;font-size:15px}.params{gap:10px}.params label{font-size:15px}.params input,.params select{width:100%}.params label{flex:1 1 120px}#asmBox{flex-basis:100%}.pick{padding:14px}.minis .buttons{justify-items:stretch}.minis a{text-align:center;font-size:14px}#format pre{font-size:13px}table td{min-width:80px}#body tr td:first-child{min-width:150px}}

@@ -1,0 +1,127 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bismark coverage | cfREISD</title><link rel="stylesheet" href="/validation/tools.css"><link rel="stylesheet" href="/validation/inputs-v31.css"><style>input[type=file]{display:none!important}
+.picker336:not([hidden]){display:inline-flex;flex-wrap:wrap;align-items:center;gap:7px 12px;margin:5px 0;max-width:100%;min-width:0;font:15px/1.5 system-ui,sans-serif;color:#436058;vertical-align:middle}
+.picker336[hidden]{display:none!important}
+.picker336 span:last-child{overflow-wrap:anywhere;min-width:0}
+.picker336 [role=button]{display:inline-flex;flex:none;background:#eef7f3;color:#155740;border:1px solid #a9cbbc;border-radius:6px;font:600 15px/1.4 system-ui,sans-serif;padding:8px 13px;cursor:pointer}
+.picker336 [role=button]:focus-visible{outline:2px solid #176951;outline-offset:2px}
+.picker336 [aria-disabled=true]{opacity:.55;cursor:default}
+</style><header><strong>cfREISD</strong><a href="/bdd#workspace">Enzyme screening</a><a href="/fragment-library/index.html">Sample library</a><a href="/theory/index.html">Theoretical mapping</a><a href="/guide.html#coverage">User guide</a></header><main><h1>Bismark coverage</h1>
+<p>Count covered CpG sites, islands and gene promoters from bisulfite sequencing. Files are analyzed on this device. Keep this tab open until the calculation finishes and download your results before leaving.</p>
+<section id="targets">
+<style>
+#targets{border-top:4px solid #166b55;scroll-margin:14px}
+#targets summary{font-size:1.28rem;font-weight:700;line-height:1.3}
+#targets details{margin:0}
+#targets .row33{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0}
+#targets :is(select,textarea,input:not([type=checkbox])){max-width:100%;background:white;padding:9px;color:#153a30;border:1px solid #bdcfc6;border-radius:6px;font:inherit}
+#targets .cols33{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+#targets .cols33>div{min-width:0;padding:15px;background:#f2f7f4;border-radius:9px}
+#targets textarea{width:100%;resize:vertical;font:14px/1.45 monospace}
+#targets label{font-weight:600}#targets input[type=number]{width:92px}
+#targets small,#targets p{font-size:14px;color:#425e53}
+#targets td{font-size:14px;white-space:nowrap}#targets th{font-size:14px;position:sticky;top:0;z-index:1}
+#targets .scroll33{max-height:430px;overflow:auto}
+#targets meter{width:62px;margin-right:7px;vertical-align:middle;accent-color:#17644e}
+#targets [role=alert]{background:#fff6e8;padding:12px;border-radius:6px}
+#targetStatus.bad33{color:#95291a}#targetStatus{overflow-wrap:anywhere}
+#targets fieldset{min-width:0;border:0;padding:0;margin:0}
+#targets .cols33 select{width:100%;font-size:14px;margin:7px 0}
+#targets button{font-size:14px}#targets input[type=file]{font-size:13px}
+@media(max-width:680px){#targets .cols33{grid-template-columns:1fr}#targets{padding:14px}}
+body{font-size:16px;line-height:1.6}
+body header{flex-wrap:wrap}
+body header a,body main button,body main label,body main p,body main select,body main input,body main #targets p,body main #targets label,body main #targets button{font-size:16px;line-height:1.5}
+body main :is(p,a,td,label,summary){overflow-wrap:anywhere}
+body main :is(div,section,aside,article,fieldset,details){min-width:0}
+body main :is(input,select,textarea,pre,button){max-width:100%;box-sizing:border-box}
+body main :is(pre,.table-wrap,.scroller,.scroll33){max-width:100%;overflow:auto;scrollbar-width:thin}
+body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;background:#f5f8f8;color:#16342f}
+body>header{display:flex;align-items:center;gap:12px 24px;border-bottom:1px solid #dbe6e2;background:white;color:#15382e;padding:14px max(20px,calc((100% - 1190px)/2))}
+body>header a{color:#175f4b;font-weight:600;text-decoration:none}
+body>header strong{font-size:24px;letter-spacing:-.8px}
+body>header a:hover{text-decoration:underline}
+body>main{max-width:1190px;margin:auto;padding:26px clamp(15px,2.2vw,32px)}
+body>main h1{font-size:32px;line-height:1.25;letter-spacing:-.7px;margin:0 0 8px}
+body>main>section{padding:22px;border-radius:10px;border:1px solid #dbe6e2;background:white;margin-bottom:20px}
+body main #targets .cols33 select,body main #targets #txt33,body main #targets #build33{font-size:16px;min-height:42px}
+body main #targets input[type=file]{font-size:14px}
+body main #targets summary{cursor:pointer}
+body main :is(select,textarea,input,button){font-family:inherit}
+body main a{color:#106950}
+body main button.secondary{border:1px solid #c7d9d1;background:#eef6f3;color:#13533e;padding:9px 14px;border-radius:7px;font-weight:600}
+body main button.secondary:hover:enabled{background:#e2f1eb}
+@media(max-width:760px){body>header{gap:9px 16px;padding:12px 16px}body>header strong{width:100%}body>main>section{padding:14px}body>main h1{font-size:28px}body>main{padding:20px 12px}body main #targets :is(.row33,.cols33) > *{max-width:100%}}
+
+body main button{white-space:normal}
+body main th,body main td,body main small,body footer[data-cfreisd-release]{font-size:14px!important}
+@media(max-width:760px){body header a,body main p,body main button,body main label,body main #targets p,body main #targets label,body main #targets button{font-size:15px}body main section{padding:15px}body main h1{font-size:28px}}
+</style>
+<details id="panel33" open><summary>Compare specified CpGs</summary>
+<p>Find the same CpGs in measured reads or parent fragments. To query coordinates alone, choose Target list only in A and select a library or your own file in B. For a paired comparison, choose a sample in each column. <a href="/guide.html#target-guide">Interpret the results</a></p>
+<fieldset id="inputs33"><div class="row33"><label for="build33">Reference</label><select id="build33"><option value="hg38">Human · hg38</option><option value="mm10">Mouse · mm10</option></select><button id="demo33" class="secondary">Run example</button><a id="get33" download>Example sites TSV</a><a id="mini33" download>Example .cov.gz</a></div>
+<label for="txt33">1 · Target CpGs</label>
+<p>One reference C per line, 1-based, e.g. chromosome and position separated by a tab or colon. BED3 or screen targets.tsv uses 0-based, half-open intervals of length two. Duplicates collapse and ROI rows are skipped. Up to 2,500 distinct CpGs.</p>
+<textarea id="txt33" rows="4" spellcheck="false" autocomplete="off"></textarea>
+<div class="row33"><label for="file33">Import TSV / BED3</label><input type="file" id="file33" accept=".txt,.tsv,.bed"><button id="default33" class="secondary">Load reference panel</button><a id="panelDL33" download>Download panel</a></div>
+<div class="cols33">
+<div><label for="A33">2 · Sample A</label><select id="A33"></select><input type="file" aria-label="Sample A file" id="Afile33" hidden><small id="Ahint33"></small></div>
+<div><label for="B33">3 · Background B (optional)</label><select id="B33"></select><input type="file" aria-label="Background B file" id="Bfile33" hidden><small id="Bhint33"></small></div>
+</div>
+<p id="cat33" aria-live="polite"></p>
+<div class="row33" id="depthRow33"><label for="depth33">Minimum pooled reads per CpG</label><input id="depth33" type="number" min="1" max="100000" value="1"><small>Coverage files only</small></div>
+<p>Use matching builds and biological sources. Six-column Bismark <a href="#format">.cov or .cov.gz</a> files report observed calls. Parent BED3 files (plain or gzip, no header) contain chromosome, start and end. They measure physical coverage only. No methylation is inferred from fragments.</p>
+<div id="notice33" role="alert" hidden><label><input type="checkbox" id="consent33" autocomplete="off"> I am authorized to send these target coordinates, assembly and selected public library IDs to this server for a temporary lookup.</label> The application returns aggregate counts per site without creating a saved job. Files remain in this browser. Use local comparisons for sensitive coordinates.</div>
+<div class="row33"><button id="run33">Compare sites</button><button class="secondary" id="reset33">Clear</button></div></fieldset>
+<button id="stop33" hidden>Cancel lookup</button>
+<output id="targetStatus" aria-live="polite"></output>
+<div id="output33" hidden><div id="cards33" class="cols33"></div>
+<div class="row33"><button id="export33" class="secondary">Download all sites · TSV</button><label><input type="checkbox" id="only33"> Show sites with evidence in either sample</label></div>
+<div class="scroll33"><table><thead id="head33"></thead><tbody id="body33"></tbody></table></div><p id="method33"></p></div>
+</details></section>
+<section id="input"><h2>Whole-genome Bismark audit</h2>
+<h2>Choose coverage data</h2>
+<div class="switch" role="group" aria-label="Input source">
+<button id="own" aria-pressed="false" aria-controls="local">Use my files</button>
+<button id="built" aria-pressed="true" aria-controls="samples">Built-in samples</button>
+</div>
+<div class="params">
+<label id="asmBox" hidden>Reference assembly<select id="assembly" class="notranslate" translate="no" required><option value="hg38" selected>Human · hg38</option><option value="mm10">Mouse · mm10</option></select></label>
+<label>Reads per CpG ≥<input id="depth" type="number" min="1" max="100000" step="1" value="5" required></label>
+<label>Distinct CpGs per region ≥<input id="sites" type="number" min="1" max="100000" step="1" value="3" required></label>
+</div>
+<div id="samples">
+<div class="pick"><div><span class="tag">HUMAN · hg38</span><h3>Plasma cfRRBS · GSM8645134</h3>
+<p>Recalculate all 5,230,168 coverage rows at your thresholds. The first run downloads a 30.1 MiB coverage file and reference data. This public pregnancy plasma sample is separate from the cancer fragment libraries.</p>
+<a id="plasma-file" href="/validation/GSM8645134_DNA076356.cov.gz" download="GSM8645134_DNA076356.cov.gz">Download coverage file</a> · <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8645134" target="_blank" rel="noreferrer">GEO source</a></div>
+<div class="buttons"><button id="full" disabled>Run full plasma sample</button><button id="example" class="secondary" disabled>View saved results</button><small>Saved results use 1/1, 5/3 and 10/5. They do not run the calculation.</small></div></div>
+<div class="minis">
+<div><h3>Human control · hg38</h3><p>At 5 / 3 expect 29 CpGs, 2 islands and 1 promoter.</p><div class="buttons"><button id="mini" class="secondary" disabled>Run hg38 test file</button><a id="test-file" href="/validation/cfREISD_mini_hg38.cov.gz" download="cfREISD_mini_hg38.cov.gz">Download hg38 test coverage file</a></div></div>
+<div><h3>Mouse control · mm10</h3><p>At 5 / 3 expect 6 CpGs, 1 island and 1 promoter.</p><div class="buttons"><button id="mouse" class="secondary" disabled>Run mm10 test file</button><a id="mouse-file" href="/validation/cfREISD_mini_mm10.cov.gz" download="cfREISD_mini_mm10.cov.gz">Download mm10 test coverage file</a></div></div>
+</div>
+<p class="quiet">Each Run button selects its own reference and uses both thresholds above. <a href="/guide.html#check">Check both controls</a></p>
+</div>
+<div id="local" hidden><p id="input-help"><a href="#format">Six-column input format and example</a><br>Choose one or more Bismark CpG <strong>.cov</strong> or <strong>.cov.gz</strong> files from the selected genome. Files stay in this browser. One file gives a bar chart. Multiple files give a heatmap.</p>
+<div class="row"><input id="files" type="file" multiple accept=".cov,.cov.gz,.gz" aria-label="Local coverage files" aria-describedby="input-help"><button id="run" disabled>Analyze files</button><button class="secondary" id="clear">Clear files</button></div>
+<p>Try a <a href="/validation/cfREISD_mini_hg38.cov.gz" download>human</a> or <a href="/validation/cfREISD_mini_mm10.cov.gz" download>mouse</a> input file. You can select several files from the same assembly in a single batch.</p></div>
+<div class="feedback"><output id="status" role="status" aria-live="polite">Loading the coverage tool. If this message stays here, reload with JavaScript enabled.</output><button id="stop" class="secondary" hidden>Cancel analysis</button></div>
+</section>
+<section id="results" hidden><h2>Observed coverage</h2><div class="scroller" id="coverage-chart"></div><div class="scroller"><table><thead><tr><th>Sample</th><th>Assembly</th><th>Depth / CpGs</th><th>Feature</th><th>Covered</th><th>Total</th><th>Covered %</th></tr></thead><tbody id="body"></tbody></table></div><p id="qc" class="quiet"></p><div class="coverage-downloads"><span id="figures" class="links"></span><button class="secondary" id="export">Download coverage TSV</button></div></section>
+
+<section id="format"><h2>Input format</h2>
+<p>Use the six columns below in this order. Separate them with tabs, omit a header and group rows by chromosome in position order. Both coordinates are one-based and equal. Use a percentage between 0 and 100 without a percent sign, followed by two nonnegative integer counts.</p>
+<div class="scroller"><table><thead><tr><th>Chromosome</th><th>Start</th><th>End</th><th>Methylation (%)</th><th>Methylated reads</th><th>Unmethylated reads</th></tr></thead><tbody><tr><td>chr1</td><td>381727</td><td>381727</td><td>40</td><td>2</td><td>3</td></tr></tbody></table></div>
+<pre aria-label="Tab-separated hg38 example">chr1	381727	381727	40	2	3
+chr1	381737	381737	40	2	3</pre>
+<p>These hg38 positions each have five reads, two of which are methylated (40%). Coverage uses the sum of the last two counts. A site with 0% methylation can be covered.</p>
+<p>The 21 <a href="/bdd#workspace">enzyme screening libraries</a> contain fragment coordinates. They lack these per-position methylation counts. Raw FASTQ, BAM, BED3, four-column bedGraph and zero-based .zero.cov files cannot be used here. <a href="/guide.html#coverage">Read the user guide</a>.</p></section>
+<section><h2>Definitions and interpretation</h2>
+<details><summary>How to read the chart, table and downloaded TSV</summary>
+<p>Each row describes one sample file, reference assembly and threshold combination. A single result is drawn as bars. With several samples or threshold combinations, each heatmap row shows one combination and each column shows one feature type. Bar length and darker cells indicate a higher percentage covered. Each chart has its own labeled scale.</p>
+<dl>
+<dt>Sample and assembly</dt><dd>The input filename (or public sample accession) and the genome used for its coordinates: hg38 for human or mm10 for mouse.</dd>
+<dt>Depth / CpGs</dt><dd>The first threshold is the minimum reads supporting a CpG, including both methylated and unmethylated calls from either strand. The second is the minimum number of distinct qualifying CpGs inside an island or promoter. The default 5 / 3 means at least five reads per site and three such sites per region.</dd>
+<dt>Feature</dt><dd>Reference CpGs are distinct genomic CG pairs, counted once across strands. A CpG island is one annotated CpG-rich interval. A promoter is one annotated gene promoter interval.</dd>
+<dt>Covered, total and covered %</dt><dd>Covered counts sites or regions meeting the thresholds. Total counts all reference features of that type on the included chromosomes. Covered % is 100 × covered / total. The TSV fraction is covered / total on a 0–1 scale. The percentage measures coverage. For methylation percentage at one input position, divide its methylated count by the sum of its methylated and unmethylated counts and multiply by 100.</dd>
+<dt>Input quality counts</dt><dd>Matching rows map to a reference CG before the depth cutoff. Off-reference rows are within a reference chromosome but miss its CG pairs. Noncanonical rows are on chromosomes or contigs outside the reference set. These file-level counts repeat across the three feature rows of the TSV.</dd>
+</dl></details><p>The denominator includes every annotated feature on the reference autosomes, X and Y. Forward and reverse strand CpG counts are summed at the same genomic dyad. Both bases of a dyad must lie inside a region. Overlapping promoters count separately for their respective genes. Unobserved chromosomes contribute to the denominator.</p><p>For testing a protocol, compare matched aliquots at equal sequencing depth with the same annotations and thresholds. These measurements depend on sample, library preparation and sequencing depth. A single MspI library cannot rank alternative enzymes. Genome-wide CpG coverage is distinct from total genomic base coverage.</p><p>Run full plasma sample recalculates GSM8645134 in your browser. View saved results opens three precomputed settings from the same file. Source: GEO series <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE282512">GSE282512</a>. Cite the original study when reusing this sample. Files with at most 1% off-reference CpG rows report those exclusions. Higher mismatch rates or any out-of-bounds coordinate reject the file.</p>
+<div class="links"><a href="/validation/figures/GSM8645134_coverage.png" download>Example PNG figure</a><a href="/validation/figures/GSM8645134_coverage.svg" download>Example SVG figure</a><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8645134">Plasma sample and .cov.gz</a><a href="https://felixkrueger.github.io/Bismark/usage/methylation-extraction/">Bismark format</a><a href="/validation/run_mspi_rrbs.sh" download>FASTQ workflow for conventional paired-end MspI RRBS</a><a href="/validation/reference/hg38/meta.json">Human reference definitions</a><a href="/validation/reference/mm10/meta.json">Mouse reference definitions</a></div></section></main><div data-cfreisd-release="31" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 20px;padding:18px 12px 24px;text-align:center;color:#39564c;font:13px/1.65 system-ui,sans-serif;border-top:1px solid #dbe6e0"><span>Free for non-commercial research · <a style="color:#185f4c" href="/LICENSE.txt">MIT License for the web interface and wrapper</a></span><a style="color:#185f4c" href="/bdd#privacy">Privacy &amp; license scope</a><a lang="zh-CN" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" style="flex:0 0 100%;text-align:center;white-space:nowrap;color:#275847">皖ICP备2026046828号-1</a></div><script type="module" src="/validation/targets33.mjs?v=330"></script><script type="module" src="/validation/page.mjs?v=336"></script></html>

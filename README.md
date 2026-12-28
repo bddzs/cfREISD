@@ -4,7 +4,7 @@ Web interface 33.6 · service 33 · scientific engine V5
 Daode Bao, Miaomiao Yan and Xueguang Sun  
 Institute of Health and Medicine, Hefei Comprehensive National Science Center, Hefei, China  
 Correspondence — Xueguang Sun. Service maintenance — Daode Bao.  
-[Public application](https://cfreisd.xyz/bdd) · [User guide](https://cfreisd.xyz/guide.html) · [Contact](https://cfreisd.xyz/bdd#about)
+[Public application](https://cfreisd.xyz/bdd) · [User guide](https://cfreisd.xyz/guide.html) · [Contact](https://cfreisd.xyz/bdd#about) · [Source DOI](https://doi.org/10.6084/m9.figshare.35497456.v2)
 
 The workflow ranks enzymes and enzyme pairs using input fragment intervals, reference sequences, target sites, target regions and configurable weights. The browser coverage tools accept coverage calls and compare selected sites with a chosen background. Fragment overlap alone does not measure methylation. Rankings describe simulations under the chosen settings. They do not establish clinical utility or experimental performance.
 
@@ -48,6 +48,10 @@ The source includes the web interface, analysis service, V5 scoring modules, ing
 - The full hosted service additionally uses biological libraries, reference sequences, [browser reference indexes](site/public/validation/reference/tools/README.md), the full GEO example and downloads. These large resources, production settings and user jobs are outside the distribution. Some links and browser checks require the hosted service. The included [Dockerfile](site/Dockerfile) describes the application image.
 
 ## Licence and citation
+
+Bao, D., Yan, M. and Sun, X. (2026). *cfREISD v33.6 — Source code for restriction enzyme screening in cell-free DNA*. Figshare, software. [https://doi.org/10.6084/m9.figshare.35497456.v2](https://doi.org/10.6084/m9.figshare.35497456.v2)
+
+The DOI identifies version 2 of the Figshare record for the [v33.6 source snapshot](https://github.com/bddzs/cfREISD/tree/v33.6). The software version is 33.6. The default branch includes citation updates made after archiving. Use the manifest supplied with the copy you download.
 
 The [V5 engine](site/operator/engine/LICENSE.txt) and the [web application and integration wrapper](site/public/LICENSE.txt) carry separate MIT notices. See [scope](LICENSE.md), [third-party notices](THIRD_PARTY_NOTICES.md) and [citation metadata](CITATION.cff). Preserve all applicable notices.
 
